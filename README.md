@@ -53,4 +53,4 @@ valgrind --tool=helgrind ./philo 5 800 200 200
 
 ## Author
 
-Made by [machaouk](https://github.com/songul24) as part of the 42 curriculum.
+Made by [machaouk](https://github.com/machaouk) as part of the 42 curriculum.
